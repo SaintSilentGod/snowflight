@@ -148,7 +148,7 @@ else if(p.shield||p.triple){panel(46,356,124,21,'#302652');txt((p.shield?'ЩИТ
 }
 if(state==='lost'||state==='pause'){box(-L,-B,W,H,'#100d3dbb');txt(state==='lost'?'ОЙ!':'ПАУЗА',114,5,white,108,true);hero(108,210,3);button(state==='lost'?'ЕЩЁ РАЗ':'ДАЛЬШЕ')}
 if(state==='chest'||state==='win'){box(-L,-B,W,H,'#15134580');chest(state==='win')
-if(state==='win'){txt('ВЫ ВЫИГРАЛИ!',65,2,white,108,true);txt('ВАШ ПРИЗ',101,1,white);txt('1000 ₽',119,4,gold,108,true);txt('В ЮМИ!',238,3,white,108,true);button('ЕЩЁ РАЗ',293);if(rand()<dt*3)burst(rand()*216,rand()*220,[red,gold,mint][R(rand()*2)],18)}
+if(state==='win'){txt('ВЫ ВЫИГРАЛИ!',65,2,white,108,true);txt('ВАШ ПРИЗ ДЛЯ ЮМИ',101,1,white);txt('2000 ₽',119,4,gold,108,true);txt('КОНВЕРТ',230,3,white,108,true);txt('В ПАКЕТЕ!',258,2,gold,108,true);button('ЕЩЁ РАЗ',293);if(rand()<dt*3)burst(rand()*216,rand()*220,[red,gold,mint][R(rand()*2)],18)}
 else{txt('ПОБЕДА!',87,4,gold,108,true);button('ОТКРЫТЬ')}}
 let x=state==='play'?166:196;panel(x-12,21,24,24,'#403574');sprite(x-7,27,1,'......w .....ww ....www wwwwwww wwwwwww wwwwwww wwwwwww wwwwwww ....www .....ww ......w');if(mute){box(x+2,32,6,2,red)}else{box(x+2,31,1,4,white);box(x+5,29,1,8,white)}
 }
